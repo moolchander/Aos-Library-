@@ -1,0 +1,91 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: monospace;
+  background: url("./bg.jpg") center center / cover no-repeat fixed;
+  color: #fff;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: rgba(40, 60, 150, 0.9);
+  z-index: -1;
+}
+.github {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+
+}
+.hero {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 90px;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 20px;
+}
+
+.section {
+  min-height: 100vh;
+  padding: 120px 8%;
+}
+
+.section h2 {
+  text-align: center;
+  font-size: 42px;
+  margin-bottom: 100px;
+  letter-spacing: 2px;
+}
+
+.row {
+  width: 100%;
+  margin-bottom: 120px;
+}
+
+.row.left {
+  display: flex;
+  justify-content: flex-start;
+}
+
+.row.right {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.box {
+  width: 480px;
+  height: 220px;
+  background: #1f2f7a;
+  border: 6px solid #ffffff;
+  display: flex;
+  align-items: center;
+  padding: 30px;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .box {
+    width: 100%;
+  }
+
+  .row.left,
+  .row.right {
+    justify-content: center;
+  }
+}
